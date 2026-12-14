@@ -5,8 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#102544">
-<meta name="description" content="Aniket Chaudhari - Student, Learner, Developer and Innovator.">
-
+<meta name="description" content="Aniket Chaudhari - Student, Learner, Developer and Innovator">
 <title>Aniket Chaudhari | Portfolio</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,682 +13,612 @@
 
 <style>
 :root {
-  --navy: #102544;
-  --blue: #2867a8;
-  --cyan: #6bb9d5;
-  --light: #f3f6fa;
-  --text: #192b43;
-  --muted: #68778b;
-  --line: #dce4ed;
+  --navy:#102544;
+  --blue:#2867a8;
+  --cyan:#6bb9d5;
+  --light:#f3f6fa;
+  --text:#192b43;
+  --muted:#68778b;
+  --line:#dce4ed;
 }
 
 * {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 85px;
+  scroll-behavior:smooth;
+  scroll-padding-top:85px;
 }
 
 body {
-  font-family: "DM Sans", sans-serif;
-  color: var(--text);
-  line-height: 1.7;
-  background: white;
+  font-family:"DM Sans",sans-serif;
+  color:var(--text);
+  line-height:1.7;
+  background:white;
 }
 
 a {
-  text-decoration: none;
-  color: inherit;
+  text-decoration:none;
+  color:inherit;
 }
 
 .container {
-  width: min(1120px, 90%);
-  margin: auto;
+  width:min(1120px,90%);
+  margin:auto;
 }
 
-/* NAVIGATION */
-
 header {
-  height: 75px;
-  position: sticky;
-  top: 0;
-  background: white;
-  border-bottom: 1px solid var(--line);
-  z-index: 100;
+  height:75px;
+  position:sticky;
+  top:0;
+  background:white;
+  border-bottom:1px solid var(--line);
+  z-index:100;
 }
 
 nav {
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
 }
 
 .logo {
-  font: 800 23px Manrope;
-  color: var(--navy);
-  letter-spacing: 2px;
+  font:800 23px Manrope;
+  color:var(--navy);
+  letter-spacing:2px;
 }
 
 .logo span {
-  color: var(--blue);
+  color:var(--blue);
 }
 
 .navlinks {
-  display: flex;
-  gap: 17px;
-  align-items: center;
+  display:flex;
+  gap:16px;
 }
 
 .navlinks a {
-  font-size: 11px;
-  font-weight: 700;
-  color: #45546a;
+  font-size:11px;
+  font-weight:700;
+  color:#45546a;
 }
 
 .navlinks a:hover {
-  color: var(--blue);
+  color:var(--blue);
 }
 
 .menu {
-  display: none;
-  background: none;
-  border: 0;
-  font-size: 25px;
-  color: var(--navy);
-  cursor: pointer;
+  display:none;
+  background:none;
+  border:0;
+  font-size:26px;
+  cursor:pointer;
 }
 
-/* GENERAL */
-
 section {
-  padding: 85px 0;
+  padding:85px 0;
 }
 
 .hero {
-  background: linear-gradient(120deg, #f4f7fb, #eaf0f7);
-  padding: 90px 0 45px;
+  background:linear-gradient(120deg,#f4f7fb,#eaf0f7);
+  padding:90px 0 50px;
 }
 
 .hero-grid {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  gap: 65px;
-  align-items: center;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:60px;
+  align-items:center;
 }
 
 .eyebrow {
-  font-size: 11px;
-  letter-spacing: 2px;
-  font-weight: 700;
-  color: var(--blue);
-  margin-bottom: 20px;
+  font-size:11px;
+  letter-spacing:2px;
+  font-weight:700;
+  color:var(--blue);
+  margin-bottom:18px;
 }
 
 h1 {
-  font: 800 clamp(48px, 7vw, 82px)/1.05 Manrope;
-  color: var(--navy);
-  letter-spacing: -4px;
+  font:800 clamp(48px,7vw,82px)/1.05 Manrope;
+  color:var(--navy);
+  letter-spacing:-4px;
 }
 
-h1 span {
-  color: var(--blue);
+h1 span,.section-title span {
+  color:var(--blue);
 }
 
 .hero h2 {
-  font: 600 20px Manrope;
-  margin: 18px 0 12px;
+  font:600 20px Manrope;
+  margin:18px 0 12px;
 }
 
 .hero p {
-  color: var(--muted);
-  max-width: 560px;
-  font-size: 14px;
+  color:var(--muted);
+  max-width:550px;
+  font-size:14px;
 }
 
 .buttons {
-  display: flex;
-  gap: 12px;
-  margin-top: 26px;
-  flex-wrap: wrap;
+  display:flex;
+  gap:12px;
+  margin-top:26px;
+  flex-wrap:wrap;
 }
 
 .btn {
-  padding: 12px 20px;
-  font-size: 12px;
-  font-weight: 700;
-  border: 1px solid var(--navy);
-  transition: .2s;
+  padding:12px 20px;
+  font-size:12px;
+  font-weight:700;
+  border:1px solid var(--navy);
 }
 
 .primary {
-  background: var(--navy);
-  color: white;
-}
-
-.primary:hover {
-  background: var(--blue);
+  background:var(--navy);
+  color:white;
 }
 
 .secondary {
-  color: var(--navy);
+  color:var(--navy);
+}
+
+.primary:hover {
+  background:var(--blue);
 }
 
 .secondary:hover {
-  background: white;
+  background:white;
 }
 
-/* PROFILE PHOTO */
-
 .profile-area {
-  display: flex;
-  justify-content: center;
+  display:flex;
+  justify-content:center;
 }
 
 .profile-card {
-  background: white;
-  padding: 12px;
-  width: 310px;
-  border: 1px solid var(--line);
-  box-shadow: 14px 14px #d3e0ed;
+  background:white;
+  padding:12px;
+  width:310px;
+  border:1px solid var(--line);
+  box-shadow:14px 14px #d3e0ed;
 }
 
 .profile-photo {
-  width: 100%;
-  height: 350px;
-  object-fit: contain;
-  object-position: center;
-  display: block;
-  background: #f1f3f5;
+  width:100%;
+  height:350px;
+  object-fit:contain;
+  object-position:center;
+  display:block;
+  background:#f1f3f5;
 }
 
 .profile-info {
-  padding: 17px 12px 12px;
+  padding:17px 12px 12px;
 }
 
 .profile-info small {
-  color: var(--blue);
-  letter-spacing: 2px;
-  font-size: 9px;
-  font-weight: 700;
+  color:var(--blue);
+  letter-spacing:2px;
+  font-size:9px;
+  font-weight:700;
 }
 
 .profile-info h2 {
-  font: 800 23px Manrope;
-  color: var(--navy);
-  margin: 5px 0;
+  font:800 23px Manrope;
+  color:var(--navy);
+  margin:5px 0;
 }
 
 .profile-info p {
-  font-size: 11px;
-  color: var(--muted);
+  font-size:11px;
+  color:var(--muted);
 }
 
 .hero-stats {
-  display: flex;
-  gap: 35px;
-  margin-top: 38px;
+  display:flex;
+  gap:35px;
+  margin-top:38px;
 }
 
 .hero-stats strong {
-  display: block;
-  font: 800 23px Manrope;
-  color: var(--navy);
+  display:block;
+  font:800 23px Manrope;
+  color:var(--navy);
 }
 
 .hero-stats small {
-  font-size: 9px;
-  letter-spacing: 1px;
-  color: var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  color:var(--muted);
 }
 
-/* SECTION STYLES */
-
 .section-light {
-  background: var(--light);
+  background:var(--light);
 }
 
 .section-navy {
-  background: var(--navy);
-  color: white;
+  background:var(--navy);
+  color:white;
 }
 
 .section-title {
-  font: 800 clamp(32px, 4vw, 46px)/1.2 Manrope;
-  color: var(--navy);
-  margin-bottom: 30px;
-  letter-spacing: -1.5px;
+  font:800 clamp(32px,4vw,46px)/1.2 Manrope;
+  color:var(--navy);
+  margin-bottom:30px;
+  letter-spacing:-1.5px;
 }
 
 .section-navy .section-title {
-  color: white;
-}
-
-.section-title span {
-  color: var(--blue);
+  color:white;
 }
 
 .two-col {
-  display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  gap: 60px;
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:60px;
 }
 
 .content p {
-  font-size: 14px;
-  color: var(--muted);
-  margin-bottom: 15px;
+  font-size:14px;
+  color:var(--muted);
+  margin-bottom:15px;
 }
 
 .content .large {
-  font-size: 17px;
-  color: var(--text);
-  line-height: 1.8;
+  font-size:17px;
+  color:var(--text);
+  line-height:1.8;
 }
 
 .facts {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-  margin-top: 30px;
-  padding-top: 25px;
-  border-top: 1px solid var(--line);
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+  margin-top:30px;
+  padding-top:25px;
+  border-top:1px solid var(--line);
 }
 
 .facts small {
-  display: block;
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 1px;
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:1px;
 }
 
 .facts strong {
-  font-size: 13px;
-  color: var(--navy);
+  font-size:13px;
+  color:var(--navy);
 }
 
-/* INTERESTS */
-
 .grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
 }
 
 .card {
-  background: white;
-  border: 1px solid var(--line);
-  padding: 25px;
-  transition: .2s;
+  background:white;
+  border:1px solid var(--line);
+  padding:25px;
+  transition:.2s;
 }
 
 .card:hover {
-  transform: translateY(-4px);
-  border-color: var(--blue);
+  transform:translateY(-4px);
+  border-color:var(--blue);
 }
 
 .card-icon {
-  font-size: 28px;
-  color: var(--blue);
+  font-size:28px;
+  color:var(--blue);
 }
 
 .card h3 {
-  font: 700 18px Manrope;
-  color: var(--navy);
-  margin: 12px 0 5px;
+  font:700 18px Manrope;
+  color:var(--navy);
+  margin:12px 0 5px;
 }
 
 .card p {
-  font-size: 12px;
-  color: var(--muted);
+  font-size:12px;
+  color:var(--muted);
 }
 
-/* SKILLS */
-
 .skill-columns {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
 }
 
 .skill-columns h3 {
-  font: 700 22px Manrope;
-  margin-bottom: 20px;
+  font:700 22px Manrope;
+  margin-bottom:20px;
 }
 
 .tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
 }
 
 .tags span {
-  font-size: 11px;
-  padding: 8px 12px;
-  border: 1px solid #d4dfeb;
-  background: white;
-  color: var(--navy);
+  font-size:11px;
+  padding:8px 12px;
+  border:1px solid #d4dfeb;
+  background:white;
+  color:var(--navy);
 }
 
 .section-navy .tags span {
-  background: transparent;
-  border-color: #50647e;
-  color: #e2eaf3;
+  background:transparent;
+  border-color:#50647e;
+  color:#e2eaf3;
 }
 
-/* JOURNEY */
-
 .journey {
-  background: white;
-  padding: 25px;
-  border: 1px solid var(--line);
-  margin-bottom: 15px;
+  background:white;
+  padding:25px;
+  border:1px solid var(--line);
+  margin-bottom:15px;
 }
 
 .journey h3 {
-  font: 700 19px Manrope;
-  color: var(--navy);
+  font:700 19px Manrope;
+  color:var(--navy);
 }
 
 .journey p {
-  font-size: 13px;
-  color: var(--muted);
-  margin: 12px 0;
+  font-size:13px;
+  color:var(--muted);
+  margin:12px 0;
 }
 
 .text-link {
-  display: inline-block;
-  color: var(--blue);
-  font-size: 12px;
-  font-weight: 700;
-  margin-top: 15px;
+  display:inline-block;
+  color:var(--blue);
+  font-size:12px;
+  font-weight:700;
+  margin-top:15px;
 }
 
 .text-link:hover {
-  text-decoration: underline;
+  text-decoration:underline;
 }
 
-/* PROJECTS */
-
 .projects {
-  border-top: 1px solid var(--line);
+  border-top:1px solid var(--line);
 }
 
 .project {
-  padding: 30px 0;
-  border-bottom: 1px solid var(--line);
-  display: grid;
-  grid-template-columns: 100px 1fr;
-  gap: 25px;
+  padding:30px 0;
+  border-bottom:1px solid var(--line);
+  display:grid;
+  grid-template-columns:100px 1fr;
+  gap:25px;
 }
 
 .project small {
-  color: var(--blue);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1px;
+  color:var(--blue);
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:1px;
 }
 
 .project h3 {
-  font: 700 24px Manrope;
-  color: var(--navy);
-  margin: 5px 0;
+  font:700 24px Manrope;
+  color:var(--navy);
+  margin:5px 0;
 }
 
 .project p {
-  font-size: 13px;
-  color: var(--muted);
-  margin-bottom: 15px;
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:15px;
 }
 
-/* DESIGN THINKING */
-
 .process {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  border: 1px solid var(--line);
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  border:1px solid var(--line);
 }
 
 .process div {
-  padding: 18px 12px;
-  border-right: 1px solid var(--line);
+  padding:18px 12px;
+  border-right:1px solid var(--line);
 }
 
 .process b {
-  display: block;
-  font: 800 24px Manrope;
-  color: var(--blue);
+  display:block;
+  font:800 24px Manrope;
+  color:var(--blue);
 }
 
 .process strong {
-  font-size: 11px;
-  color: var(--navy);
+  font-size:11px;
+  color:var(--navy);
 }
 
-/* ACHIEVEMENTS */
-
 .achievement {
-  display: flex;
-  gap: 18px;
-  align-items: center;
-  padding: 22px;
-  background: white;
-  border: 1px solid var(--line);
+  display:flex;
+  gap:18px;
+  align-items:center;
+  padding:22px;
+  background:white;
+  border:1px solid var(--line);
 }
 
 .achievement-mark {
-  background: #edf3fa;
-  color: var(--blue);
-  padding: 13px;
-  font-weight: 800;
+  background:#edf3fa;
+  color:var(--blue);
+  padding:13px;
+  font-weight:800;
 }
 
 .achievement h3 {
-  font: 700 15px Manrope;
-  color: var(--navy);
+  font:700 15px Manrope;
+  color:var(--navy);
 }
 
 .achievement p {
-  font-size: 12px;
-  color: var(--muted);
+  font-size:12px;
+  color:var(--muted);
 }
-
-.certificate {
-  margin-top: 25px;
-  background: white;
-  border: 1px solid var(--line);
-  padding: 25px;
-}
-
-.certificate h3 {
-  font: 700 21px Manrope;
-  color: var(--navy);
-}
-
-.certificate p {
-  font-size: 13px;
-  color: var(--muted);
-  margin: 10px 0;
-}
-
-/* COMPETITIONS */
 
 .competition-card {
-  background: white;
-  border: 1px solid var(--line);
-  padding: 25px;
-  min-height: 235px;
-  display: flex;
-  flex-direction: column;
+  background:white;
+  border:1px solid var(--line);
+  padding:25px;
+  min-height:235px;
+  display:flex;
+  flex-direction:column;
 }
 
 .competition-card small {
-  font-size: 10px;
-  color: var(--blue);
-  font-weight: 700;
-  letter-spacing: 1px;
+  font-size:10px;
+  color:var(--blue);
+  font-weight:700;
+  letter-spacing:1px;
 }
 
 .competition-card h3 {
-  font: 700 20px Manrope;
-  color: var(--navy);
-  margin: 15px 0;
+  font:700 20px Manrope;
+  color:var(--navy);
+  margin:15px 0;
 }
 
 .competition-card p {
-  font-size: 12px;
-  color: var(--muted);
+  font-size:12px;
+  color:var(--muted);
 }
 
 .competition-card a {
-  margin-top: auto;
-  padding-top: 20px;
+  margin-top:auto;
+  padding-top:20px;
 }
 
-/* COMMUNITY */
-
 .impact-item {
-  padding: 18px 0;
-  border-top: 1px solid #465c77;
+  padding:18px 0;
+  border-top:1px solid #465c77;
 }
 
 .impact-item h3 {
-  font: 700 17px Manrope;
+  font:700 17px Manrope;
 }
 
 .impact-item p {
-  font-size: 12px;
-  color: #c0ccdb;
+  font-size:12px;
+  color:#c0ccdb;
 }
 
-/* CONTACT */
-
 .contact {
-  background: linear-gradient(120deg, #102544, #1b416c);
-  color: white;
+  background:linear-gradient(120deg,#102544,#1b416c);
+  color:white;
 }
 
 .contact h2 {
-  font: 800 clamp(45px, 7vw, 75px) Manrope;
+  font:800 clamp(45px,7vw,75px) Manrope;
 }
 
 .contact p {
-  color: #c3d0df;
-  margin: 15px 0;
+  color:#c3d0df;
+  margin:15px 0;
 }
 
 .email {
-  font: 700 22px Manrope;
-  color: white;
-  border-bottom: 1px solid var(--cyan);
-  display: inline-block;
-  padding: 10px 0;
+  font:700 22px Manrope;
+  color:white;
+  border-bottom:1px solid var(--cyan);
+  display:inline-block;
+  padding:10px 0;
 }
 
 .contact-links {
-  display: flex;
-  gap: 25px;
-  margin-top: 30px;
-  flex-wrap: wrap;
-  font-size: 12px;
+  display:flex;
+  gap:25px;
+  margin-top:30px;
+  flex-wrap:wrap;
+  font-size:12px;
 }
 
 .contact-links a:hover {
-  color: var(--cyan);
+  color:var(--cyan);
 }
 
-/* FOOTER */
-
 footer {
-  background: #0b1a2e;
-  color: #bdcad9;
-  padding: 25px 0;
-  font-size: 11px;
+  background:#0b1a2e;
+  color:#bdcad9;
+  padding:25px 0;
+  font-size:11px;
 }
 
 footer .container {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
 }
 
-/* MOBILE */
-
 @media(max-width:850px) {
-  .navlinks { gap: 10px; }
-  .navlinks a { font-size: 10px; }
-  .hero-grid { gap: 30px; }
-  .two-col { gap: 30px; }
+  .navlinks {gap:10px;}
+  .navlinks a {font-size:10px;}
 }
 
 @media(max-width:650px) {
-  section { padding: 65px 0; }
-
-  .menu { display: block; }
+  section {padding:65px 0;}
+  .menu {display:block;}
 
   .navlinks {
-    display: none;
-    position: absolute;
-    top: 75px;
-    left: 0;
-    width: 100%;
-    background: white;
-    padding: 20px;
-    flex-direction: column;
-    align-items: flex-start;
-    box-shadow: 0 8px 15px #00000012;
+    display:none;
+    position:absolute;
+    top:75px;
+    left:0;
+    width:100%;
+    background:white;
+    padding:20px;
+    flex-direction:column;
+    align-items:flex-start;
+    box-shadow:0 8px 15px #00000012;
   }
 
-  .navlinks.open { display: flex; }
-  .navlinks a { font-size: 13px; padding: 7px; }
+  .navlinks.open {display:flex;}
+  .navlinks a {font-size:13px;padding:7px;}
 
-  .hero-grid, .two-col {
-    grid-template-columns: 1fr;
-    gap: 35px;
+  .hero-grid,.two-col {
+    grid-template-columns:1fr;
+    gap:35px;
   }
 
-  .hero { padding-top: 60px; }
-  h1 { font-size: 54px; }
-
-  .profile-card { width: min(310px, 100%); }
-  .profile-photo { height: 350px; }
-
-  .grid { grid-template-columns: 1fr 1fr; }
-  .skill-columns { grid-template-columns: 1fr; gap: 35px; }
-  .project { grid-template-columns: 1fr; gap: 8px; }
-
-  .process { grid-template-columns: repeat(3, 1fr); }
-
-  .process div:nth-child(3) { border-right: 0; }
-  .process div:nth-child(-n+3) {
-    border-bottom: 1px solid var(--line);
-  }
-
-  .hero-stats { gap: 20px; }
+  .hero {padding-top:60px;}
+  h1 {font-size:54px;}
+  .profile-card {width:min(310px,100%);}
+  .grid {grid-template-columns:1fr 1fr;}
+  .skill-columns {grid-template-columns:1fr;gap:35px;}
+  .project {grid-template-columns:1fr;gap:8px;}
+  .process {grid-template-columns:repeat(3,1fr);}
+  .process div:nth-child(3) {border-right:0;}
+  .process div:nth-child(-n+3) {border-bottom:1px solid var(--line);}
+  .hero-stats {gap:20px;}
 }
 
 @media(max-width:400px) {
-  .grid { grid-template-columns: 1fr; }
-  h1 { font-size: 45px; }
+  .grid {grid-template-columns:1fr;}
+  h1 {font-size:45px;}
 }
 </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-
 <header>
 <nav class="container">
-
 <a href="#home" class="logo">AC<span>.</span></a>
-
-<button class="menu" id="menu" aria-label="Open navigation">☰</button>
+<button class="menu" id="menu" aria-label="Open menu">☰</button>
 
 <div class="navlinks" id="navlinks">
 <a href="#about">About</a>
@@ -701,14 +630,12 @@ footer .container {
 <a href="#competitions">Competitions</a>
 <a href="#contact">Contact</a>
 </div>
-
 </nav>
 </header>
 
 <main>
 
 <!-- HOME -->
-
 <section class="hero" id="home">
 <div class="container hero-grid">
 
@@ -737,15 +664,15 @@ and turning ideas into real-world solutions.
 </div>
 </div>
 
-<!-- YOUR PHOTO -->
 <div class="profile-area">
 <div class="profile-card">
 
+<!-- PHOTO FILE: shadow.png -->
 <img
-src="./shadow.webp"
+src="./shadow.png"
 alt="Aniket Chaudhari"
 class="profile-photo"
-onerror="this.alt='Photo not found. Check shadow.webp in your GitHub repository.'"
+onerror="this.alt='Photo not found - check shadow.png';"
 >
 
 <div class="profile-info">
@@ -761,7 +688,6 @@ onerror="this.alt='Photo not found. Check shadow.webp in your GitHub repository.
 </section>
 
 <!-- ABOUT -->
-
 <section class="section-light" id="about">
 <div class="container two-col">
 
@@ -771,7 +697,6 @@ onerror="this.alt='Photo not found. Check shadow.webp in your GitHub repository.
 </div>
 
 <div class="content">
-
 <p class="large">
 Curious learner passionate about Mathematics and Science.
 I love reading books and comics, exploring new ideas through
@@ -790,112 +715,65 @@ meaningful contributions to society.
 <div><small>GRADE</small><strong>8th Standard</strong></div>
 <div><small>SCHOOL</small><strong>Amba School For Excellence</strong></div>
 </div>
-
 </div>
 </div>
 </section>
 
 <!-- INTERESTS -->
-
 <section id="interests">
 <div class="container">
-
 <div class="eyebrow">02 / INTERESTS</div>
 <h2 class="section-title">Interests & Hobbies</h2>
 
 <div class="grid">
-
-<div class="card">
-<div class="card-icon">♟</div>
-<h3>Chess</h3>
-<p>Strategic thinking and planning.</p>
-</div>
-
-<div class="card">
-<div class="card-icon">🏏</div>
-<h3>Cricket</h3>
-<p>Teamwork and sportsmanship.</p>
-</div>
-
-<div class="card">
-<div class="card-icon">♫</div>
-<h3>Playing Sitar</h3>
-<p>Classical Indian music.</p>
-</div>
-
-<div class="card">
-<div class="card-icon">▤</div>
-<h3>Reading</h3>
-<p>Books, comics and new ideas.</p>
-</div>
-
-<div class="card">
-<div class="card-icon">⌘</div>
-<h3>Robotics</h3>
-<p>Building and programming.</p>
-</div>
-
-<div class="card">
-<div class="card-icon">⚡</div>
-<h3>Technology</h3>
-<p>Exploring innovation.</p>
-</div>
-
+<div class="card"><div class="card-icon">♟</div><h3>Chess</h3><p>Strategic thinking and planning.</p></div>
+<div class="card"><div class="card-icon">🏏</div><h3>Cricket</h3><p>Teamwork and sportsmanship.</p></div>
+<div class="card"><div class="card-icon">♫</div><h3>Playing Sitar</h3><p>Classical Indian music.</p></div>
+<div class="card"><div class="card-icon">▤</div><h3>Reading</h3><p>Books, comics and new ideas.</p></div>
+<div class="card"><div class="card-icon">⌘</div><h3>Robotics</h3><p>Building and programming.</p></div>
+<div class="card"><div class="card-icon">⚡</div><h3>Technology</h3><p>Exploring innovation.</p></div>
 </div>
 </div>
 </section>
 
 <!-- SKILLS -->
-
 <section class="section-navy" id="skills">
 <div class="container">
-
 <div class="eyebrow">03 / MY SKILLS</div>
 <h2 class="section-title">Skills & Abilities</h2>
 
 <div class="skill-columns">
-
 <div>
 <h3>Technical Skills</h3>
 <div class="tags">
-<span>3D Design</span>
-<span>Product Design</span>
-<span>Design Thinking</span>
-<span>Website Development</span>
-<span>Prototyping</span>
-<span>Robotics</span>
+<span>3D Design</span><span>Product Design</span>
+<span>Design Thinking</span><span>Website Development</span>
+<span>Prototyping</span><span>Robotics</span>
 </div>
 </div>
 
 <div>
 <h3>Human Skills</h3>
 <div class="tags">
-<span>Creativity</span>
-<span>Communication</span>
-<span>Leadership</span>
-<span>Problem Solving</span>
-<span>Presentation Skills</span>
-<span>Teamwork</span>
+<span>Creativity</span><span>Communication</span>
+<span>Leadership</span><span>Problem Solving</span>
+<span>Presentation Skills</span><span>Teamwork</span>
 <span>Self-Discipline</span>
 </div>
 </div>
-
 </div>
 </div>
 </section>
 
 <!-- JOURNEY -->
-
 <section class="section-light" id="journey">
 <div class="container two-col">
-
 <div>
 <div class="eyebrow">04 / LEARNING JOURNEY</div>
 <h2 class="section-title">My Learning<br><span>Journey.</span></h2>
 </div>
 
 <div>
-
 <div class="journey">
 <h3>Zero2Maker Program</h3>
 <p><strong>Zero2Maker Maker Space</strong> — Where ideas become reality.</p>
@@ -908,15 +786,11 @@ length, width and height.
 </p>
 
 <div class="tags">
-<span>Ideation</span>
-<span>2D to 3D</span>
-<span>Prototyping</span>
-<span>Technical Skills</span>
+<span>Ideation</span><span>2D to 3D</span>
+<span>Prototyping</span><span>Technical Skills</span>
 </div>
 
-<a class="text-link" href="https://ase-play.zero2maker.com/aniketc" target="_blank" rel="noopener">
-View My Zero2Maker Profile ↗
-</a>
+<a class="text-link" href="https://ase-play.zero2maker.com/aniketc" target="_blank" rel="noopener">View My Zero2Maker Profile ↗</a>
 </div>
 
 <div class="journey">
@@ -926,16 +800,13 @@ Planning and executing group activities taught me about teamwork,
 communication, time management and handling unexpected challenges.
 </p>
 </div>
-
 </div>
 </div>
 </section>
 
 <!-- PROJECTS -->
-
 <section id="projects">
 <div class="container">
-
 <div class="eyebrow">05 / PROJECTS</div>
 <h2 class="section-title">My Projects</h2>
 
@@ -945,21 +816,16 @@ communication, time management and handling unexpected challenges.
 <small>PROJECT 01</small>
 <div>
 <h3>Traffic Flow Optimizer</h3>
-
 <p>
 A smart traffic management project exploring how cameras,
 Raspberry Pi 4 and ESP8266 controllers can help monitor traffic
 at a four-road intersection. The project also explores AI-based
 analysis and a live website dashboard.
 </p>
-
 <div class="tags">
-<span>Artificial Intelligence</span>
-<span>IoT</span>
-<span>Engineering</span>
-<span>Problem Solving</span>
+<span>Artificial Intelligence</span><span>IoT</span>
+<span>Engineering</span><span>Problem Solving</span>
 </div>
-
 <p><strong>Team:</strong> Aniket, Darsh, Dhairya and Dhruv</p>
 </div>
 </article>
@@ -968,18 +834,14 @@ analysis and a live website dashboard.
 <small>PROJECT 02</small>
 <div>
 <h3>SWAYAM-PAK L.C.</h3>
-
 <p>
 We planned dinner for hostel students and staff in a short time
 and prepared food together. Challenges such as communicating
 through sign language and adapting to team changes taught me
 decision-making, teamwork and adaptability.
 </p>
-
 <div class="tags">
-<span>Decision Making</span>
-<span>Teamwork</span>
-<span>Adaptability</span>
+<span>Decision Making</span><span>Teamwork</span><span>Adaptability</span>
 </div>
 </div>
 </article>
@@ -988,16 +850,13 @@ decision-making, teamwork and adaptability.
 <small>PROJECT 03</small>
 <div>
 <h3>OUTING L.T.M</h3>
-
 <p>
 We planned and executed an outing to Science City, Ahmedabad.
 This experience helped me understand communication, planning,
 time management and problem-solving.
 </p>
-
 <div class="tags">
-<span>Time Management</span>
-<span>Problem Solving</span>
+<span>Time Management</span><span>Problem Solving</span>
 <span>Crisis Management</span>
 </div>
 </div>
@@ -1008,10 +867,8 @@ time management and problem-solving.
 </section>
 
 <!-- DESIGN THINKING -->
-
 <section class="section-light" id="design">
 <div class="container">
-
 <div class="eyebrow">06 / DESIGN THINKING</div>
 <h2 class="section-title">Design Thinking & Innovation</h2>
 
@@ -1029,75 +886,52 @@ I think of different ideas, share them with others, discuss possible
 solutions and choose the best idea. Then I develop a prototype,
 test it and improve it.
 </p>
-
 </div>
 </section>
 
 <!-- ACHIEVEMENTS -->
-
 <section id="achievements">
 <div class="container">
-
 <div class="eyebrow">07 / ACHIEVEMENTS</div>
 <h2 class="section-title">Achievements & Milestones</h2>
 
 <div class="grid">
-
 <div class="achievement">
 <div class="achievement-mark">1ST</div>
-<div>
-<h3>JNV Exam – 2024</h3>
-<p>1st Place · Patan</p>
-</div>
+<div><h3>JNV Exam – 2024</h3><p>1st Place · Patan</p></div>
 </div>
 
 <div class="achievement">
 <div class="achievement-mark">1ST</div>
-<div>
-<h3>Vikas Vartul – 2025</h3>
-<p>1st Place · 7th Standard</p>
-</div>
+<div><h3>Vikas Vartul – 2025</h3><p>1st Place · 7th Standard</p></div>
 </div>
 
 <div class="achievement">
 <div class="achievement-mark">✦</div>
-<div>
-<h3>CET – 2024</h3>
-<p>Participant · Patan</p>
-</div>
+<div><h3>CET – 2024</h3><p>Participant · Patan</p></div>
 </div>
 
 <div class="achievement">
 <div class="achievement-mark">✦</div>
-<div>
-<h3>Annual Day – 2025</h3>
-<p>Robotics Participant</p>
+<div><h3>Annual Day – 2025</h3><p>Robotics Participant</p></div>
 </div>
 </div>
 
-</div>
-
-<div class="certificate">
-<div class="eyebrow">CERTIFICATE OF PARTICIPATION</div>
+<div class="journey" style="margin-top:25px">
+<div class="eyebrow">COMPETITION EXPERIENCE</div>
 <h3>HCL JIGSAW – Edition 7</h3>
 <p>
-Successfully participated in Round 2 of HCL Jigsaw – Edition 7.
-The certificate recognizes dedication, critical thinking and
-problem-solving.
+Participated in Round 2 of HCL Jigsaw – Edition 7.
+Explored problem-solving, teamwork and innovation.
 </p>
-<a class="text-link" href="https://hcljigsaw.com/" target="_blank" rel="noopener">
-HCL JIGSAW Official Website ↗
-</a>
+<a class="text-link" href="https://hcljigsaw.com/" target="_blank" rel="noopener">HCL JIGSAW Official Website ↗</a>
 </div>
-
 </div>
 </section>
 
 <!-- COMPETITIONS -->
-
 <section class="section-light" id="competitions">
 <div class="container">
-
 <div class="eyebrow">08 / COMPETITIONS</div>
 <h2 class="section-title">Competitions & Opportunities</h2>
 
@@ -1110,17 +944,15 @@ HCL JIGSAW Official Website ↗
 Participated in Round 2 of HCL Jigsaw – Edition 7,
 exploring problem-solving and innovation.
 </p>
-<a class="text-link" href="https://hcljigsaw.com/" target="_blank" rel="noopener">
-Official Website ↗
-</a>
+<a class="text-link" href="https://hcljigsaw.com/" target="_blank" rel="noopener">Official Website ↗</a>
 </div>
 
 <div class="competition-card">
-<small>DETAILS TO CONFIRM</small>
+<small>EVENT INFORMATION</small>
 <h3>Ignosi Competition</h3>
 <p>
-Competition details and participation information
-will be added after confirming the official event.
+Competition information and participation details.
+The official event link will be added after confirmation.
 </p>
 </div>
 
@@ -1129,11 +961,9 @@ will be added after confirming the official event.
 <h3>Technovation</h3>
 <p>
 Exploring technology, app development and innovation.
-Programme participation and eligibility are to be confirmed.
+Participation and eligibility are to be confirmed.
 </p>
-<a class="text-link" href="https://technovationchallenge.org/get-involved/students/" target="_blank" rel="noopener">
-Official Student Information ↗
-</a>
+<a class="text-link" href="https://technovationchallenge.org/get-involved/students/" target="_blank" rel="noopener">Official Student Information ↗</a>
 </div>
 
 </div>
@@ -1141,10 +971,8 @@ Official Student Information ↗
 </section>
 
 <!-- COMMUNITY IMPACT -->
-
 <section class="section-navy" id="impact">
 <div class="container two-col">
-
 <div>
 <div class="eyebrow">09 / COMMUNITY IMPACT</div>
 <h2 class="section-title">Leadership through<br>small actions.</h2>
@@ -1171,22 +999,18 @@ system where students share responsibilities and work together.
 <p>Many students work together across different departments.</p>
 </div>
 </div>
-
 </div>
 </section>
 
 <!-- FUTURE GOALS -->
-
 <section id="goals">
 <div class="container two-col">
-
 <div>
 <div class="eyebrow">10 / FUTURE GOALS</div>
 <h2 class="section-title">Building Towards<br><span>The Future.</span></h2>
 </div>
 
 <div class="content">
-
 <h3 style="font:700 23px Manrope;color:var(--navy);margin-bottom:15px">
 Engineer & Innovator
 </h3>
@@ -1202,25 +1026,18 @@ society and inspire other students to become makers and inventors.
 </p>
 
 <div class="tags">
-<span>Public Speaking</span>
-<span>Presentation Skills</span>
-<span>Teamwork</span>
-<span>Leadership</span>
-<span>Problem-Solving</span>
-<span>Critical Thinking</span>
+<span>Public Speaking</span><span>Presentation Skills</span>
+<span>Teamwork</span><span>Leadership</span>
+<span>Problem-Solving</span><span>Critical Thinking</span>
 </div>
-
 </div>
 </div>
 </section>
 
 <!-- CONTACT -->
-
 <section class="contact" id="contact">
 <div class="container">
-
 <div class="eyebrow" style="color:var(--cyan)">11 / GET IN TOUCH</div>
-
 <h2>Let's Connect.</h2>
 
 <p>
@@ -1233,20 +1050,15 @@ aniketkc110@gmail.com ↗
 </a>
 
 <div class="contact-links">
-<a href="https://ase-play.zero2maker.com/aniketc" target="_blank" rel="noopener">
-Zero2Maker Profile ↗
-</a>
-<a href="https://github.com/aniketkc110-max" target="_blank" rel="noopener">
-GitHub ↗
-</a>
+<a href="https://ase-play.zero2maker.com/aniketc" target="_blank" rel="noopener">Zero2Maker Profile ↗</a>
+<a href="https://github.com/aniketkc110-max" target="_blank" rel="noopener">GitHub ↗</a>
+<a href="https://aniketkc110-max.github.io/sun/" target="_blank" rel="noopener">My Other Website ↗</a>
+<a href="https://aniketc.base44.app/" target="_blank" rel="noopener">My Base44 Website ↗</a>
 </div>
-
 </div>
 </section>
 
 </main>
-
-<!-- FOOTER -->
 
 <footer>
 <div class="container">
@@ -1262,8 +1074,7 @@ const links = document.getElementById("navlinks");
 
 menu.addEventListener("click", () => {
   links.classList.toggle("open");
-  menu.textContent =
-    links.classList.contains("open") ? "×" : "☰";
+  menu.textContent = links.classList.contains("open") ? "×" : "☰";
 });
 
 links.querySelectorAll("a").forEach(link => {
@@ -1273,8 +1084,7 @@ links.querySelectorAll("a").forEach(link => {
   });
 });
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
